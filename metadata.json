@@ -1,0 +1,5 @@
+{
+  "name": "Synthesize Big Watermelon - Suika Clone",
+  "description": "A physics-based puzzle game where you drop and merge fruits to reach the ultimate watermelon. Built with Matter.js and React.",
+  "requestFramePermissions": []
+}
